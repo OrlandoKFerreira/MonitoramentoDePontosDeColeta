@@ -92,11 +92,6 @@ public class PontoColetaService {
         return repository.existsById(id);
     }
 
-    // Mantido por compatibilidade com chamadas antigas.
-    public boolean pontoColetalExiste(Long id) {
-        return repository.existsById(id);
-    }
-
     // Obter quantidade de pontos
     public long contarPontos() {
         return repository.count();
