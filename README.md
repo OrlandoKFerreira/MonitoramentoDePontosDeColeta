@@ -149,8 +149,3 @@ src/main/java/com/monitoramento_agua/
 │   └── PontoColetaRepository.java
 └── service/
     └── PontoColetaService.java
-```
-
-## Observacao
-
-O cadastro de equipes de monitoramento aparece no enunciado como desafio extra opcional. Esta versao implementa o CRUD principal de pontos de coleta.
